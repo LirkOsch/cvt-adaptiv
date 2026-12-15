@@ -488,7 +488,24 @@ img {
 .header__auth-btn2:hover {
   background: #cc221b;
 }
+input[type="checkbox"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+}
 
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: #E5261E;
+  font-size: 13px;
+  position: absolute;
+  top: -2px;
+  left: 2px;
+}
 @media (max-width: 900px) {
   .header__search {
     flex: 1 1 200px;
