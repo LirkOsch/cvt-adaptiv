@@ -642,3 +642,31 @@ img {
     font-size: 14px;
   }
 }
+.checkbox__input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.checkbox__box {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.checkbox__input:checked + .checkbox__box::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 5px;
+  height: 9px;
+  border: solid #E5261E;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
