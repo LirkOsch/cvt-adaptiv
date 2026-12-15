@@ -6,6 +6,38 @@
     <meta name="description" content="Вход в личный кабинет ВидеоСервис.">
     <link rel="stylesheet" href="css/style.css">
     <title>Вход — ВидеоСервис</title>
+    <style>
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .checkbox input[type="checkbox"] {
+            appearance: none;
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            margin: 0;
+            border: 1px solid #333333;
+            border-radius: 4px;
+            background-color: #ffffff;
+            cursor: pointer;
+            position: relative;
+        }
+        .checkbox input[type="checkbox"]:checked::after {
+            content: "";
+            position: absolute;
+            left: 4px;
+            top: 1px;
+            width: 5px;
+            height: 9px;
+            border: solid #E5261E;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+    </style>
 </head>
 <body>
 <main class="over">
