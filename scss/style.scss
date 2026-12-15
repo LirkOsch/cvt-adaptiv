@@ -431,15 +431,40 @@ img{
     margin-bottom: 24px;
 }
 
-.checkbox{
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-family: $font-regular;
-    color: $text;
-    font-size: 16px;
-    margin-bottom: 24px;
-}
+.checkbox { // 1 открылась
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Rubik-Regular;
+  color: #333333;
+  font-size: 16px;
+  margin-bottom: 24px;
+  cursor: pointer;
+
+  input { // 2 открылась
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+
+    &:checked::after { // 3 открылась
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 1px;
+      width: 5px;
+      height: 9px;
+      border: solid #E5261E;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    } // 3 закрылась
+  } // 2 закрылась
+} // 1 закрылась
+
 
 .textarea{
     width: 100%;
