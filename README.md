@@ -27,6 +27,15 @@ iPhone 12 Pro (390 px).
 `section`, `article`, `ul/li`, `h1–h3`, `address`, `time`). Оставлены только
 необходимые рабочие элементы: `img`, `a`, `form`, `input`, `button`.
 
+## Стили (SCSS)
+
+Исходник стилей — `scss/style.scss`, из него собирается `css/style.css`.
+Сборка:
+
+```bash
+npx sass scss/style.scss css/style.css --no-source-map
+```
+
 ## Запуск
 
 Открыть `index.html` в браузере или поднять локальный сервер:
